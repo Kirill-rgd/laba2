@@ -1,19 +1,71 @@
+/**
+ * @file modeBetaCipher.h
+ * @author Влазнев К.П.
+ * @version 1.0
+ * @date 02.12.2026
+ * @brief Заголовочный файл модуля шифрования методом маршрутной перестановки
+ * @details Реализует класс modeBetaCipher для шифрования и расшифрования
+ *          русскоязычных сообщений методом табличной маршрутной перестановки.
+ *          Маршрут записи: по горизонтали слева направо, сверху вниз.
+ *          Маршрут считывания: сверху вниз, справа налево.
+ */
+
 #pragma once
 #include <string>
 #include "cipher_error.h"
 
+/**
+ * @brief Класс шифрования методом маршрутной перестановки
+ * @details Ключ (количество столбцов таблицы) устанавливается в конструкторе.
+ *          Максимально допустимое количество столбцов: 10000.
+ *          Минимально допустимое количество столбцов: 2.
+ */
 class modeBetaCipher {
 private:
-    unsigned cols;
-    static const unsigned MAX_COLUMNS = 10000;
+    unsigned cols; ///< Количество столбцов таблицы
+    static const unsigned MAX_COLUMNS = 10000; ///< Максимально допустимое число столбцов
 
+    /**
+     * @brief Валидация открытого текста
+     * @param s Исходный текст
+     * @return Валидный текст (только прописные русские буквы и пробелы)
+     * @throw cipher_error если после фильтрации текст пуст
+     */
     std::wstring getValidOpenText(const std::wstring& s);
+
+    /**
+     * @brief Валидация шифротекста
+     * @param s Исходный шифротекст
+     * @return Валидный шифротекст
+     * @throw cipher_error если текст пустой или содержит недопустимые символы
+     */
     std::wstring getValidCipherText(const std::wstring& s);
 
 public:
-    modeBetaCipher() = delete;
+    modeBetaCipher() = delete; ///< Конструктор по умолчанию запрещён
+
+    /**
+     * @brief Конструктор с установкой ключа (количества столбцов)
+     * @param key Количество столбцов таблицы (2 <= key <= 10000)
+     * @throw cipher_error если key < 2 или key > 10000
+     */
     explicit modeBetaCipher(unsigned key);
 
+    /**
+     * @brief Зашифровывание текста методом маршрутной перестановки
+     * @param text Открытый текст
+     * @return Зашифрованная строка
+     * @throw cipher_error если текст пустой, содержит непечатные символы,
+     *        или количество столбцов больше длины текста
+     */
     std::wstring encrypt(const std::wstring& text);
+
+    /**
+     * @brief Расшифровывание шифротекста методом маршрутной перестановки
+     * @param text Шифротекст
+     * @return Расшифрованная строка
+     * @throw cipher_error если текст пустой, содержит непечатные символы,
+     *        или количество столбцов больше длины текста
+     */
     std::wstring decrypt(const std::wstring& text);
 };
