@@ -1,0 +1,44 @@
+\begin{theindex}
+
+  \item {/home/alina/laba2/cipher\_error.h}, \hyperpage{15}
+  \item {/home/alina/laba2/modAlphaCipher.cpp}, \hyperpage{17}
+  \item {/home/alina/laba2/modAlphaCipher.h}, \hyperpage{18}
+
+  \indexspace
+
+  \item {cipher\_error}, \hyperpage{7}
+    \subitem {cipher\_error}, \hyperpage{8}
+  \item {convert}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+  \item {getValidKey}
+    \subitem {modAlphaCipher}, \hyperpage{13}
+  \item {getValidOpenText}
+    \subitem {modAlphaCipher}, \hyperpage{13}
+
+  \indexspace
+
+  \item {modAlphaCipher}, \hyperpage{8}
+    \subitem {convert}, \hyperpage{10}
+    \subitem {decrypt}, \hyperpage{11}
+    \subitem {encrypt}, \hyperpage{11}
+    \subitem {getValidCipherText}, \hyperpage{12}
+    \subitem {getValidKey}, \hyperpage{13}
+    \subitem {getValidOpenText}, \hyperpage{13}
+    \subitem {modAlphaCipher}, \hyperpage{9}
+
+\end{theindex}

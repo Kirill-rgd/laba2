@@ -1,0 +1,28 @@
+\doxysection{/home/alina/laba2/mode\+Beta\+Cipher.h}
+\hypertarget{modeBetaCipher_8h_source}{}\label{modeBetaCipher_8h_source}\mbox{\hyperlink{modeBetaCipher_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{cipher__error_8h}{cipher\_error.h}}"{}}}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmodeBetaCipher}{modeBetaCipher}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \mbox{\hyperlink{classmodeBetaCipher_a15bc3f884cf6fdb14732f8f4ff0009a4}{cols}};\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \mbox{\hyperlink{classmodeBetaCipher_abf1513c30660016436903ec73ca6cf7f}{MAX\_COLUMNS}}\ =\ 10000;\ }
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00034\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodeBetaCipher_afed8bcc8d803126d9786e83f2853d60d}{getValidOpenText}}(\textcolor{keyword}{const}\ std::wstring\&\ s);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00042\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodeBetaCipher_a397a667df3d80617b1eb2a50e555fc28}{getValidCipherText}}(\textcolor{keyword}{const}\ std::wstring\&\ s);}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{classmodeBetaCipher_a9ddaf1a7b42e69210d148f79bb91ddd0}{modeBetaCipher}}()\ =\ \textcolor{keyword}{delete};\ }
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classmodeBetaCipher_a9ddaf1a7b42e69210d148f79bb91ddd0}{modeBetaCipher}}(\textcolor{keywordtype}{unsigned}\ key);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00061\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodeBetaCipher_a49874c9c9d208587fbcd50bf405444ac}{encrypt}}(\textcolor{keyword}{const}\ std::wstring\&\ text);}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00070\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodeBetaCipher_a9eb2458a00d80abcf96900d4ca10f19b}{decrypt}}(\textcolor{keyword}{const}\ std::wstring\&\ text);}
+\DoxyCodeLine{00071\ \};}
+
+\end{DoxyCode}

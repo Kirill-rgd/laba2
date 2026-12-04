@@ -1,0 +1,7 @@
+<map id="/home/alina/laba2/cipher_error.h" name="/home/alina/laba2/cipher_error.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл класса исключения для модулей шифрования" alt="" coords="19,5,201,45"/>
+<area shape="rect" id="Node000002" href="$modAlphaCipher_8h.html" title="Заголовочный файл модуля шифрования методом Гронсфельда" alt="" coords="5,93,215,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,59,113,93,107,93,107,59"/>
+<area shape="rect" id="Node000003" href="$modAlphaCipher_8cpp.html" title="Файл реализации класса modAlphaCipher (шифр Гронсфельда)" alt="" coords="5,181,215,221"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,147,113,181,107,181,107,147"/>
+</map>

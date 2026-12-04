@@ -1,0 +1,197 @@
+\doxysection{Класс mode\+Beta\+Cipher}
+\hypertarget{classmodeBetaCipher}{}\label{classmodeBetaCipher}\index{modeBetaCipher@{modeBetaCipher}}
+
+
+Класс шифрования методом маршрутной перестановки  
+
+
+
+
+{\ttfamily \#include $<$mode\+Beta\+Cipher.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmodeBetaCipher_a9ddaf1a7b42e69210d148f79bb91ddd0}\label{classmodeBetaCipher_a9ddaf1a7b42e69210d148f79bb91ddd0} 
+{\bfseries mode\+Beta\+Cipher} ()=delete
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию запрещён \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classmodeBetaCipher_a2013ca61c8d3dfb289939fcb84ec526a}{mode\+Beta\+Cipher}} (unsigned key)
+\begin{DoxyCompactList}\small\item\em Конструктор с установкой ключа (количества столбцов) \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmodeBetaCipher_a49874c9c9d208587fbcd50bf405444ac}{encrypt}} (const std\+::wstring \&text)
+\begin{DoxyCompactList}\small\item\em Зашифровывание текста методом маршрутной перестановки \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmodeBetaCipher_a9eb2458a00d80abcf96900d4ca10f19b}{decrypt}} (const std\+::wstring \&text)
+\begin{DoxyCompactList}\small\item\em Расшифровывание шифротекста методом маршрутной перестановки \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+std\+::wstring \mbox{\hyperlink{classmodeBetaCipher_afed8bcc8d803126d9786e83f2853d60d}{get\+Valid\+Open\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация открытого текста \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmodeBetaCipher_a397a667df3d80617b1eb2a50e555fc28}{get\+Valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация шифротекста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmodeBetaCipher_a15bc3f884cf6fdb14732f8f4ff0009a4}\label{classmodeBetaCipher_a15bc3f884cf6fdb14732f8f4ff0009a4} 
+unsigned {\bfseries cols}
+\begin{DoxyCompactList}\small\item\em Количество столбцов таблицы \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые статические данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmodeBetaCipher_abf1513c30660016436903ec73ca6cf7f}\label{classmodeBetaCipher_abf1513c30660016436903ec73ca6cf7f} 
+static const unsigned {\bfseries MAX\+\_\+\+COLUMNS} = 10000
+\begin{DoxyCompactList}\small\item\em Максимально допустимое число столбцов \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс шифрования методом маршрутной перестановки 
+
+Ключ (количество столбцов таблицы) устанавливается в конструкторе. Максимально допустимое количество столбцов\+: 10000. Минимально допустимое количество столбцов\+: 2. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classmodeBetaCipher_a2013ca61c8d3dfb289939fcb84ec526a}\label{classmodeBetaCipher_a2013ca61c8d3dfb289939fcb84ec526a} 
+\index{modeBetaCipher@{modeBetaCipher}!modeBetaCipher@{modeBetaCipher}}
+\index{modeBetaCipher@{modeBetaCipher}!modeBetaCipher@{modeBetaCipher}}
+\doxysubsubsection{\texorpdfstring{modeBetaCipher()}{modeBetaCipher()}}
+{\footnotesize\ttfamily mode\+Beta\+Cipher\+::mode\+Beta\+Cipher (\begin{DoxyParamCaption}\item[{unsigned}]{key }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор с установкой ключа (количества столбцов) 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em key} & Количество столбцов таблицы (2 \texorpdfstring{$<$}{<}= key \texorpdfstring{$<$}{<}= 10000) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если key \texorpdfstring{$<$}{<} 2 или key \texorpdfstring{$>$}{>} 10000 \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classmodeBetaCipher_a9eb2458a00d80abcf96900d4ca10f19b}\label{classmodeBetaCipher_a9eb2458a00d80abcf96900d4ca10f19b} 
+\index{modeBetaCipher@{modeBetaCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!modeBetaCipher@{modeBetaCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::wstring mode\+Beta\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Расшифровывание шифротекста методом маршрутной перестановки 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Шифротекст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если текст пустой, содержит непечатные символы, или количество столбцов больше длины текста\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Шифротекст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если текст пустой, содержит непечатные символы, или количество столбцов больше длины текста\\
+\hline
+\end{DoxyExceptions}
+Таблица заполняется по столбцам справа налево сверху вниз, открытый текст читается по строкам слева направо \Hypertarget{classmodeBetaCipher_a49874c9c9d208587fbcd50bf405444ac}\label{classmodeBetaCipher_a49874c9c9d208587fbcd50bf405444ac} 
+\index{modeBetaCipher@{modeBetaCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!modeBetaCipher@{modeBetaCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::wstring mode\+Beta\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Зашифровывание текста методом маршрутной перестановки 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если текст пустой, содержит непечатные символы, или количество столбцов больше длины текста\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если текст пустой, содержит непечатные символы, или количество столбцов больше длины текста\\
+\hline
+\end{DoxyExceptions}
+Текст записывается в таблицу по строкам слева направо, шифртекст считывается по столбцам справа налево сверху вниз \Hypertarget{classmodeBetaCipher_a397a667df3d80617b1eb2a50e555fc28}\label{classmodeBetaCipher_a397a667df3d80617b1eb2a50e555fc28} 
+\index{modeBetaCipher@{modeBetaCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!modeBetaCipher@{modeBetaCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::wstring mode\+Beta\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация шифротекста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный шифротекст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный шифротекст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если текст пустой или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classmodeBetaCipher_afed8bcc8d803126d9786e83f2853d60d}\label{classmodeBetaCipher_afed8bcc8d803126d9786e83f2853d60d} 
+\index{modeBetaCipher@{modeBetaCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!modeBetaCipher@{modeBetaCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::wstring mode\+Beta\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация открытого текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный текст (только прописные русские буквы и пробелы) 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & если после фильтрации текст пуст \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+/home/alina/laba2/\mbox{\hyperlink{modeBetaCipher_8h}{mode\+Beta\+Cipher.\+h}}\item 
+/home/alina/laba2/\mbox{\hyperlink{modeBetaCipher_8cpp}{mode\+Beta\+Cipher.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,38 @@
+\begin{theindex}
+
+  \item {/home/alina/laba2/cipher\_error.h}, \hyperpage{15}
+  \item {/home/alina/laba2/modeBetaCipher.cpp}, \hyperpage{17}
+  \item {/home/alina/laba2/modeBetaCipher.h}, \hyperpage{18}
+
+  \indexspace
+
+  \item {cipher\_error}, \hyperpage{7}
+    \subitem {cipher\_error}, \hyperpage{8}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modeBetaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modeBetaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {modeBetaCipher}, \hyperpage{12}
+  \item {getValidOpenText}
+    \subitem {modeBetaCipher}, \hyperpage{13}
+
+  \indexspace
+
+  \item {modeBetaCipher}, \hyperpage{8}
+    \subitem {decrypt}, \hyperpage{10}
+    \subitem {encrypt}, \hyperpage{10}
+    \subitem {getValidCipherText}, \hyperpage{12}
+    \subitem {getValidOpenText}, \hyperpage{13}
+    \subitem {modeBetaCipher}, \hyperpage{9}
+
+\end{theindex}

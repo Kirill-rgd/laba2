@@ -1,0 +1,10 @@
+<map id="/home/alina/laba2/modeBetaCipher.h" name="/home/alina/laba2/modeBetaCipher.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля шифрования методом маршрутной перестановки" alt="" coords="5,5,216,45"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="35,167,93,192"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,47,74,154,69,153,102,45"/>
+<area shape="rect" id="Node000003" href="$cipher__error_8h.html" title="Заголовочный файл класса исключения для модулей шифрования" alt="" coords="102,93,213,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,44,146,80,141,83,120,47"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="144,121,92,160,88,156,141,117"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="118,167,205,192"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="161,119,163,153,157,153,155,119"/>
+</map>

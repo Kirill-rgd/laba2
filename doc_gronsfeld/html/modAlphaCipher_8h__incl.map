@@ -1,0 +1,14 @@
+<map id="/home/alina/laba2/modAlphaCipher.h" name="/home/alina/laba2/modAlphaCipher.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля шифрования методом Гронсфельда" alt="" coords="5,5,215,45"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="51,167,110,192"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,48,49,68,28,94,26,111,31,127,55,156,51,159,26,129,20,111,24,92,45,64,72,43"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="39,93,101,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="103,47,85,82,80,80,98,44"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="126,93,177,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="122,44,141,80,136,82,118,47"/>
+<area shape="rect" id="Node000005" href="$cipher__error_8h.html" title="Заголовочный файл класса исключения для модулей шифрования" alt="" coords="201,93,312,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="146,43,224,84,222,89,144,48"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="229,121,123,164,121,159,227,116"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="213,167,300,192"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="259,119,259,153,254,153,254,119"/>
+</map>
